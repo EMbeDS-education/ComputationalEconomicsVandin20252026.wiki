@@ -27,12 +27,12 @@ Use the right-sidebar to
 |---|---|---|---|---|
 | 1 |  16/03/26  | 14:30-16:00  | Introduction to course <br> Introduction to programming 1  |      Sede centrale, Aula 10 |
 | 2 |  17/03/26  | 14:30-16:00  | Introduction to programming 2   |  Sede centrale, Aula 10 |
-| 3 |  __~~23/03/26~~__ <br/> Referendum  | 14:30-16:00  | Introduction to programming 3 <br> Application to economic ABM  | Sede centrale, Aula 10 |
+| 3 |  __30/03/26 16:00-17:30~~23/03/26~~__ <br/> Referendum  | 14:30-16:00  | Introduction to programming 3 <br> Application to economic ABM  | Sede centrale, Aula 10 |
 | 4 |  24/03/26  | 14:30-16:00  | Numpy   |  Sede centrale, Aula 10 |
 | 5 |  25/03/26  | 14:30-16:00  | Pandas 1 <br> Application to Financial data and COVID-19 |  Sede centrale, Aula 10 |
 | 6 |  30/03/26  | 14:30-16:00  | Pandas 2 <br> Application to Financial data and COVID-19  |  Sede centrale, Aula 10 |
 | 7 |  31/03/26  | 14:30-16:00  | Part 3, class 1  |  Sede centrale, Aula 10 |
-| 8 | __~~13/04/26~~__ <br/> Insitutional meeting  | 14:30-16:00  | Part 3, class 2  |  Sede centrale, Aula 10 |
+| 8 | __~~13/04/26~~01/04/26 10:30-12__ <br/> Insitutional meeting  | 14:30-16:00  | Part 3, class 2  |  Sede centrale, Aula 10 |
 | 9 |  15/04/26  | 14:30-16:00  | Part 3, class 3  |  Sede centrale, Aula 10 |
 | 10 |  20/04/26  | 14:30-16:45  | Part 3, class 4  |  Sede centrale, Aula 10 |
 
