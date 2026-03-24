@@ -33,7 +33,7 @@ Use the right-sidebar to
 | 6 |  30/03/26  | 14:30-16:00  | Pandas 2 <br> Application to Financial data and COVID-19  |  Sede centrale, Aula 10 |
 | 7 |  31/03/26  | 14:30-16:00  | Part 3, class 1  |  Sede centrale, Aula 10 |
 | 8 | 15/04/26 14:30-16 <br/> Insitutional meeting  | 14:30-16:00  | Part 3, class 2  |  Sede centrale, Aula 10 |
-| 9 |  15/04/26  | 16:00-17:30  | Part 3, class 3  |  Sede centrale, Aula 10 |
+| 9 |  16/04/26  | 14:30-16:00  | Part 3, class 3  |  Sede centrale, Aula 10 |
 | 10 |  20/04/26  | 14:30-16:45  | Part 3, class 4  |  Sede centrale, Aula 10 |
 
 
