@@ -32,7 +32,7 @@ Use the right-sidebar to
 | 5 |  30/03/26  | 14:30-16:00  | Numpy   |  Sede centrale, Aula Magna Storica |
 | 6 |  __30/03/26__  | 16:00-17:30  | Pandas 1 <br> Application to Financial data and COVID-19  | Sede centrale, Aula Magna Storica |
 | 7 |  __01/04/26__  | 13:30-15:00  |  Pandas 2 <br> Application to Financial data and COVID-19  |  Sede centrale, Aula Magna Storica |
-| 8 | __15/04/26__    | 12:00-13:30  | Part 3, Automated Analysis of ABMs  |  Toscanelli, Aula 2 |
+| 8 | __15/04/26__    | 12:30-14:00  | Part 3, Automated Analysis of ABMs  |  Centrale, Aula 2 |
 | 9 |  15/04/26  | 14:30-16:00  | Part 3, Mesa: ABMs in Python  |  Boyl, Talento all'opera |
 | 10 |  20/04/26  | 14:30-16:45  | Part 3, Mesa: ABMs in Python 2  |  Boyl, Talento all'opera |
 
