@@ -12,4 +12,10 @@
   - Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputationalEconomicsVandin20252026/blob/main/jupyter/jupyterNotebooks/assignments/P2_NumPy_Assignments.ipynb)
 
 ## Part 3
-- TODO
+- [Automated analysis of ABMs via statistical model checking (SMC) - MultiVeStA](https://github.com/EMbeDS-education/ComputationalEconomicsVandin20252026/blob/main/slides/MultiVeStA.pdf)
+- [On SMC of the Island model](https://github.com/EMbeDS-education/ComputationalEconomicsVandin20252026/blob/main/slides/smcIsland.pdf)
+- Mesa: The python ABM library
+  - [Slides multivesta mesa](https://github.com/EMbeDS-education/ComputationalEconomicsVandin20252026/blob/main/slides/MultiVeStA_MESA.pdf)
+  - [Slides mesa](https://github.com/EMbeDS-education/ComputationalEconomicsVandin20252026/blob/main/slides/mesa.pdf)
+  - [Notebook](https://github.com/EMbeDS-education/ComputationalEconomicsVandin20252026/blob/main/jupyter/jupyterNotebooks/P3_mesa.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputationalEconomicsVandin20252026/blob/main/jupyter/jupyterNotebooks/P3_mesa.ipynb)
